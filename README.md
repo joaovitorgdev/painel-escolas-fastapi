@@ -1,5 +1,7 @@
 # Painel de Escolas — FastAPI (demo)
 
+[![CI](https://github.com/joaovitorgdev/painel-escolas-fastapi/actions/workflows/ci.yml/badge.svg)](https://github.com/joaovitorgdev/painel-escolas-fastapi/actions/workflows/ci.yml)
+
 Painel web para acompanhar o **parque tecnológico e a conectividade de uma rede de escolas**:
 mapa por regional e município, indicadores, relatórios montados pelo usuário, cadastro de
 escolas e uma área de documentos com upload de arquivos e fotos, compartilhada pela equipe.
